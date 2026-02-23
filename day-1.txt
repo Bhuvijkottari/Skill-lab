@@ -1,0 +1,33 @@
+Day-1 
+Operating system-It is interface between user and hardware.
+OS layers:
+1.hardware
+2.Kernel-heart of os
+3.System libraries
+4.Shell
+5.Appliaction layer
+Installing Ubuntu and linux.
+File and Directory Operations:
+	1.ls: list directory contents and files
+	2.cd: Change directory
+	3.pwd: Print working directory
+	4.mkdir: Make directories
+	5.rm: remove files
+              6.cp: copy files and directories
+	7.mv: Move or remame files and directories
+Text Editing:
+	1.vi : editing the files
+	2.vim: editing the files
+	3.nano: editing the files
+System Information and monitoring -Text Processing and View   
+1.	top: Display linux task
+2.	htop: interactive process viewer
+3.	grep: Print lines matching a pattern
+4.	head: Output the first part of files
+5.	tail: Output the last part of files
+6.	less: View files contents interactively
+7.	cat: Concatenate and display files
+Creating user:
+	1.useradd: command to add new user    Ex: useradd username
+Setting Password:
+              1.passwd: Command to set or change a user password   Ex:passwd username
